@@ -1,7 +1,7 @@
 /*
  * VFXAnimator.cs
  * 
- * Author: Aron Ireal Lewis Pence
+ * Author: Roll4d4
  * License: Creative Commons Attribution 4.0 International (CC BY 4.0)
  * 
  * You are free to:
