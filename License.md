@@ -1,5 +1,5 @@
 Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
-Copyright (c) 2024 Aron Irel Lewis Pence (Roll4d4 Studio)
+Copyright (c) 2024 Roll4d4
 
 This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
 
